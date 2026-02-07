@@ -1,4 +1,4 @@
-# MyFin - Small & Medium Enterprises Finance Management System
+# MyFin - SME Finance Management System
 
 <p align="center">
   <img src="assets/MyFin.png" alt="MyFin Logo" width="200"/>
@@ -58,7 +58,7 @@
 
 <table>
   <tr>
-    <td><img src="screenshots/login.png" alt="Login Screen" width="250"/></td>
+    <td><img src="screenshots/login.png" alt="Login Screen" width="242"/></td>
     <td><img src="screenshots/dashboard.png" alt="Dashboard" width="250"/></td>
     <td><img src="screenshots/upload.png" alt="Document Upload" width="250"/></td>
   </tr>
@@ -68,7 +68,7 @@
     <td align="center"><b>Document Upload</b></td>
   </tr>
   <tr>
-    <td><img src="screenshots/reports.png" alt="Reports" width="250"/></td>
+    <td><img src="screenshots/reports.png" alt="Reports" width="247"/></td>
     <td><img src="screenshots/insights.png" alt="AI Insights" width="250"/></td>
     <td><img src="screenshots/profile.png" alt="Profile" width="250"/></td>
   </tr>
