@@ -58,7 +58,7 @@
 
 <table>
   <tr>
-    <td><img src="screenshots/login.png" alt="Login Screen" width="253"/></td>
+    <td><img src="screenshots/login.png" alt="Login Screen" width="250"/></td>
     <td><img src="screenshots/dashboard.png" alt="Dashboard" width="250"/></td>
     <td><img src="screenshots/upload.png" alt="Document Upload" width="250"/></td>
   </tr>
@@ -68,12 +68,12 @@
     <td align="center"><b>Document Upload</b></td>
   </tr>
   <tr>
-    <td><img src="screenshots/reports.png" alt="Reports" width="260"/></td>
+    <td><img src="screenshots/reports.png" alt="Reports" width="250"/></td>
     <td><img src="screenshots/insights.png" alt="AI Insights" width="250"/></td>
     <td><img src="screenshots/profile.png" alt="Profile" width="250"/></td>
   </tr>
   <tr>
-    <td align="center"><b>Reports & Analytics</b></td>
+    <td align="center"><b>Reports</b></td>
     <td align="center"><b>AI Financial Insights</b></td>
     <td align="center"><b>User Profile</b></td>
   </tr>
